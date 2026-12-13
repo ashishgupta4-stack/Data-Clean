@@ -1,0 +1,20 @@
+ID,Name,Age,City,Salary
+1,  rahul sharma ,22,mumbai,35000
+2,PRIYA   patel,24,Pune,38000
+3,amit verma,N/A,Delhi,36000
+3,amit verma,N/A,Delhi,36000
+4,Sneha Rao,23,mumbai,40000
+5,karan mehta,abc,Nashik,37000
+6,Neha Joshi,25,PUNE,39000
+7,Rohit Singh,250,Delhi,41000
+8,Anjali Nair,26,Mumbai,9999999
+9,Vikram Das,27,Pune,42000
+10,pooja kulkarni,,Nashik,
+
+11,Arjun Reddy,28,Mumbai
+12,Divya Iyer,24,delhi,38500
+12,divya iyer,24,Delhi,38500
+13,Manish Gupta,29,Nashik,43000
+14,Kavita Desai,23,pune,null
+,,,,
+15,Rahul Sharma,22,Mumbai,35000
